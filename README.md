@@ -6,8 +6,8 @@
 
 <p align="center">
   <em>A golf lesson in your language.</em><br>
-  <a href="https://ikartuzov-hub.github.io/birdie/">Live demo</a> ·
-  <a href="https://ikartuzov-hub.github.io/seedwave-catalog/hub">SeedWave Hub</a> ·
+  <a href="https://b.seedwave.pt/">Live demo</a> ·
+  <a href="https://seedwave.pt/hub/">SeedWave Hub</a> ·
   <a href="https://www.linkedin.com/in/igor-kartuzov">Built by Igor Kartuzov</a>
 </p>
 
@@ -23,7 +23,7 @@ Birdie is the same SeedWave engine that powers Treino — pointed at a completel
 `SeedWave three-layer engine` · `multilingual (RU/EN/PT/ES/DE)` · `GitHub Pages` · `two-theme UI (day/night)`
 
 ## See it live
-- **Demo:** https://ikartuzov-hub.github.io/birdie/
+- **Demo:** https://b.seedwave.pt/
 - Compare it to Treino: different product, identical engine.
 
 ## Screenshots
@@ -44,5 +44,5 @@ Birdie is the same SeedWave engine that powers Treino — pointed at a completel
 ---
 
 <p align="center">
-  <sub>© Igor Kartuzov · <a href="https://ikartuzov-hub.github.io/seedwave-catalog/hub">SeedWave</a> — AI-first studio · Madeira, EU</sub>
+  <sub>© Igor Kartuzov · <a href="https://seedwave.pt/hub/">SeedWave</a> — AI-first studio · Madeira, EU</sub>
 </p>

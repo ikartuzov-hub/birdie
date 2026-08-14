@@ -194,6 +194,7 @@
   .appfoot{padding:22px 18px 128px;text-align:center;font-size:12px;color:var(--sand-dim)}
   .appfoot a{color:var(--sand-dim);text-decoration:none;border-bottom:1px solid var(--line)}
 </style>
+<link rel="canonical" href="https://b.seedwave.pt/">
 </head>
 <body>
 
@@ -249,7 +250,7 @@ const App = {
   toggleTheme(){
     const cur = document.documentElement.getAttribute('data-theme')==='light' ? 'night' : 'light';
     this.applyTheme(cur); this.store('set','theme',cur);
-    const hl=document.getElementById('hubLink'); if(hl && this.lang) hl.href='https://ikartuzov-hub.github.io/seedwave-catalog/hub/?lang='+this.lang+'&theme='+this.theme;
+    const hl=document.getElementById('hubLink'); if(hl && this.lang) hl.href='https://seedwave.pt/hub/?lang='+this.lang+'&theme='+this.theme;
   },
 
   renderLangMenu(){
@@ -292,7 +293,7 @@ const App = {
     document.getElementById('app').classList.remove('hidden');
     document.querySelectorAll('#langmenu button').forEach(b=>b.classList.toggle('on', b.dataset.lang===code));
     var lc=document.getElementById('langCode'); if(lc) lc.textContent=code.toUpperCase();
-    const hl=document.getElementById('hubLink'); if(hl) hl.href='https://ikartuzov-hub.github.io/seedwave-catalog/hub/?lang='+code+'&theme='+(this.theme||'night');
+    const hl=document.getElementById('hubLink'); if(hl) hl.href='https://seedwave.pt/hub/?lang='+code+'&theme='+(this.theme||'night');
     const al=document.getElementById('authorLink'); if(al) al.href='https://www.linkedin.com/in/igor-kartuzov/';
     this.renderNav();
     this.go(this.view);
